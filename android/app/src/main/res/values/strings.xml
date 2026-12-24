@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reward Assist</string>
+    <string name="accessibility_service_description">Membantu mengotomatiskan penutupan iklan reward (TikTok &amp; Pine Drama), melewati iklan sela drama setelah jeda 5 detik, dan menjalankan 100 pencarian TikTok secara split-screen.</string>
+</resources>
